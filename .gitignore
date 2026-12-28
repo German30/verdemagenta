@@ -39,7 +39,8 @@ testem.log
 /typings
 __screenshots__/
 
-
+./env
+./env.example
 # Credenciales locales
 # Impeccable
 .impeccable/review/
